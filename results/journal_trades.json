@@ -10581,5 +10581,24 @@
     "srsi_4h": 67.4,
     "trend_1d": "空",
     "srsi_1d": 69.9
+  },
+  {
+    "coin": "ETH-USDT",
+    "direction": "做空",
+    "entry_price": 1520.0,
+    "exit_price": 1487.61,
+    "pnl_usdt": 2.43,
+    "pnl_pct": 2.18,
+    "entry_time": "2026-12-10 00:22",
+    "exit_time": "2026-12-10 21:30",
+    "entry_ts": 1796833361861,
+    "mae_pct": 0,
+    "mfe_pct": 0,
+    "trend_1h": "多",
+    "srsi_1h": 87.5,
+    "trend_4h": "多",
+    "srsi_4h": 79.6,
+    "trend_1d": "空",
+    "srsi_1d": 69.2
   }
 ]
