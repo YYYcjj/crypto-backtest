@@ -10619,5 +10619,24 @@
     "srsi_4h": 64.4,
     "trend_1d": "空",
     "srsi_1d": 76.5
+  },
+  {
+    "coin": "TRUMP-USDT",
+    "direction": "做空",
+    "entry_price": 0.7677,
+    "exit_price": 0.791,
+    "pnl_usdt": -6.29,
+    "pnl_pct": -2.95,
+    "entry_time": "2026-12-14 16:31",
+    "exit_time": "2026-12-14 17:41",
+    "entry_ts": 1797237060022,
+    "mae_pct": 0,
+    "mfe_pct": 0,
+    "trend_1h": "多",
+    "srsi_1h": 96.2,
+    "trend_4h": "多",
+    "srsi_4h": 88.1,
+    "trend_1d": "多",
+    "srsi_1d": 51.7
   }
 ]
