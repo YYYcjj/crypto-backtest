@@ -10621,6 +10621,25 @@
     "srsi_1d": 76.5
   },
   {
+    "coin": "ETH-USDT",
+    "direction": "做空",
+    "entry_price": 1478.0,
+    "exit_price": 1378.81,
+    "pnl_usdt": 20.33,
+    "pnl_pct": 7.19,
+    "entry_time": "2026-12-13 00:11",
+    "exit_time": "2026-12-15 18:04",
+    "entry_ts": 1797091911894,
+    "mae_pct": 0,
+    "mfe_pct": 0,
+    "trend_1h": "多",
+    "srsi_1h": 50.6,
+    "trend_4h": "多",
+    "srsi_4h": 100.0,
+    "trend_1d": "空",
+    "srsi_1d": 89.4
+  },
+  {
     "coin": "TRUMP-USDT",
     "direction": "做空",
     "entry_price": 0.7677,
@@ -10638,5 +10657,24 @@
     "srsi_4h": 88.1,
     "trend_1d": "多",
     "srsi_1d": 51.7
+  },
+  {
+    "coin": "WLD-USDT",
+    "direction": "做空",
+    "entry_price": 0.2088,
+    "exit_price": 0.193,
+    "pnl_usdt": 21.6,
+    "pnl_pct": 8.19,
+    "entry_time": "2026-12-14 20:03",
+    "exit_time": "2026-12-15 17:09",
+    "entry_ts": 1797249788088,
+    "mae_pct": 0,
+    "mfe_pct": 0,
+    "trend_1h": "空",
+    "srsi_1h": 15.5,
+    "trend_4h": "多",
+    "srsi_4h": 60.4,
+    "trend_1d": "空",
+    "srsi_1d": 66.6
   }
 ]
