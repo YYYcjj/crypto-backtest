@@ -10733,5 +10733,43 @@
     "srsi_4h": 92.7,
     "trend_1d": "空",
     "srsi_1d": 30.4
+  },
+  {
+    "coin": "DOGE-USDT",
+    "direction": "做空",
+    "entry_price": 0.04643,
+    "exit_price": 0.04751,
+    "pnl_usdt": -4.65,
+    "pnl_pct": -2.27,
+    "entry_time": "2026-12-18 09:27",
+    "exit_time": "2026-12-19 00:43",
+    "entry_ts": 1797557273540,
+    "mae_pct": 0,
+    "mfe_pct": 0,
+    "trend_1h": "空",
+    "srsi_1h": 10.2,
+    "trend_4h": "多",
+    "srsi_4h": 94.1,
+    "trend_1d": "空",
+    "srsi_1d": 27.3
+  },
+  {
+    "coin": "ZEC-USDT",
+    "direction": "做空",
+    "entry_price": 666.0,
+    "exit_price": 689.48,
+    "pnl_usdt": -6.1,
+    "pnl_pct": -3.41,
+    "entry_time": "2026-12-18 23:40",
+    "exit_time": "2026-12-19 08:34",
+    "entry_ts": 1797608432524,
+    "mae_pct": 0,
+    "mfe_pct": 0,
+    "trend_1h": "多",
+    "srsi_1h": 100.0,
+    "trend_4h": "多",
+    "srsi_4h": 18.7,
+    "trend_1d": "空",
+    "srsi_1d": 54.4
   }
 ]
