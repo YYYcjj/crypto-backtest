@@ -10904,5 +10904,43 @@
     "srsi_4h": 39.7,
     "trend_1d": "多",
     "srsi_1d": 55.4
+  },
+  {
+    "coin": "ETH-USDT",
+    "direction": "做多",
+    "entry_price": 1525.0,
+    "exit_price": 1486.84,
+    "pnl_usdt": -5.95,
+    "pnl_pct": -2.5,
+    "entry_time": "2026-12-23 15:12",
+    "exit_time": "2026-12-23 22:35",
+    "entry_ts": 1798009931253,
+    "mae_pct": 0,
+    "mfe_pct": 0,
+    "trend_1h": "多",
+    "srsi_1h": 0.0,
+    "trend_4h": "多",
+    "srsi_4h": 90.6,
+    "trend_1d": "空",
+    "srsi_1d": 70.3
+  },
+  {
+    "coin": "DOGE-USDT",
+    "direction": "做多",
+    "entry_price": 0.0494,
+    "exit_price": 0.04841,
+    "pnl_usdt": -5.59,
+    "pnl_pct": -2.0,
+    "entry_time": "2026-12-23 19:05",
+    "exit_time": "2026-12-23 22:35",
+    "entry_ts": 1798023933248,
+    "mae_pct": 0,
+    "mfe_pct": 0,
+    "trend_1h": "多",
+    "srsi_1h": 43.2,
+    "trend_4h": "多",
+    "srsi_4h": 69.1,
+    "trend_1d": "空",
+    "srsi_1d": 76.6
   }
 ]
