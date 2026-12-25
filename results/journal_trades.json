@@ -10942,5 +10942,24 @@
     "srsi_4h": 69.1,
     "trend_1d": "空",
     "srsi_1d": 76.6
+  },
+  {
+    "coin": "WLD-USDT",
+    "direction": "做多",
+    "entry_price": 0.256,
+    "exit_price": 0.2581,
+    "pnl_usdt": 1.51,
+    "pnl_pct": 0.82,
+    "entry_time": "2026-12-24 01:09",
+    "exit_time": "2026-12-24 22:30",
+    "entry_ts": 1798045788666,
+    "mae_pct": 0,
+    "mfe_pct": 0,
+    "trend_1h": "多",
+    "srsi_1h": 96.6,
+    "trend_4h": "多",
+    "srsi_4h": 93.9,
+    "trend_1d": "多",
+    "srsi_1d": 82.1
   }
 ]
