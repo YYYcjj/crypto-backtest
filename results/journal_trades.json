@@ -10961,5 +10961,24 @@
     "srsi_4h": 93.9,
     "trend_1d": "多",
     "srsi_1d": 82.1
+  },
+  {
+    "coin": "ZEC-USDT",
+    "direction": "做多",
+    "entry_price": 712.0,
+    "exit_price": 802.42,
+    "pnl_usdt": 24.41,
+    "pnl_pct": 12.7,
+    "entry_time": "2026-12-24 07:26",
+    "exit_time": "2026-12-25 21:12",
+    "entry_ts": 1798068363792,
+    "mae_pct": 0,
+    "mfe_pct": 0,
+    "trend_1h": "多",
+    "srsi_1h": 69.6,
+    "trend_4h": "多",
+    "srsi_4h": 83.7,
+    "trend_1d": "多",
+    "srsi_1d": 76.9
   }
 ]
