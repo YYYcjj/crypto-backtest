@@ -10980,5 +10980,24 @@
     "srsi_4h": 83.7,
     "trend_1d": "多",
     "srsi_1d": 76.9
+  },
+  {
+    "coin": "DOGE-USDT",
+    "direction": "做多",
+    "entry_price": 0.0498,
+    "exit_price": 0.04879,
+    "pnl_usdt": -5.96,
+    "pnl_pct": -2.03,
+    "entry_time": "2026-12-25 23:35",
+    "exit_time": "2026-12-27 05:29",
+    "entry_ts": 1798212928703,
+    "mae_pct": 0,
+    "mfe_pct": 0,
+    "trend_1h": "空",
+    "srsi_1h": 0.0,
+    "trend_4h": "多",
+    "srsi_4h": 46.1,
+    "trend_1d": "空",
+    "srsi_1d": 87.9
   }
 ]
